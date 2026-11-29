@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28T14:21:12.196207+00:00",
+  "generated": "2026-11-29T14:24:42.846529+00:00",
   "count": {
-    "PFC-M": 27,
+    "PFC-M": 26,
     "PFC-W": 16,
-    "LFC": 33,
+    "LFC": 32,
     "UNION": 2,
     "FRA-M": 3,
     "FRA-W": 2,
@@ -14,8 +14,8 @@
     "FLYERS": 76,
     "PHILLIES": 136
   },
-  "total": 379,
-  "paris_venue_known": 18,
+  "total": 377,
+  "paris_venue_known": 17,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
     {
@@ -1346,7 +1346,8 @@
     "ESPN roster lookup unresolved: FRA-W in fifa.world.w. No match was guessed.",
     "ESPN roster lookup unresolved: USA-W in fifa.world.w. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.w.championship/teams?limit=1000: HTTP Error 404: Not Found",
-    "ESPN roster lookup unresolved: USA-W in concacaf.w.championship. No match was guessed."
+    "ESPN roster lookup unresolved: USA-W in concacaf.w.championship. No match was guessed.",
+    "Official feed UNION: ICS downloaded but no unambiguous team fixtures parsed; ESPN/seed fixtures preserved"
   ],
   "explanation": "Providers are not exhaustive. Missing on a provider does not imply cancelled. Club calendars need validated direct ICS URLs in feeds.json."
 }
