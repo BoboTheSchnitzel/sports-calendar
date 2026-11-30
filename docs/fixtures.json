@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020281",
-    "start": "2026-11-09T00:00:00+00:00",
-    "home": "Calgary Flames",
-    "away": "Philadelphia Flyers",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020281",
-    "status": "scheduled",
-    "scores": {
-      "home": 4,
-      "away": 3
-    },
-    "venue": "Scotiabank Saddledome",
-    "uid": "FLYERS-NHL-2026020281@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020284",
     "start": "2026-11-10T02:30:00+00:00",
     "home": "Vancouver Canucks",
@@ -3008,158 +2991,6 @@
   },
   {
     "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873044",
-    "start": "2026-11-08T18:00:00+00:00",
-    "home": "Philadelphia Eagles",
-    "away": "New York Giants",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 11,
-      "away": 19
-    },
-    "venue": "Lincoln Financial Field",
-    "uid": "EAGLES-ESPN-401873044@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873076",
-    "start": "2026-11-22T18:00:00+00:00",
-    "home": "Philadelphia Eagles",
-    "away": "Pittsburgh Steelers",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 19,
-      "away": 16
-    },
-    "venue": "Lincoln Financial Field",
-    "uid": "EAGLES-ESPN-401873076@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873080",
-    "start": "2026-11-26T21:30:00+00:00",
-    "home": "Dallas Cowboys",
-    "away": "Philadelphia Eagles",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 38,
-      "away": 39
-    },
-    "venue": "AT&T Stadium",
-    "uid": "EAGLES-ESPN-401873080@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873104",
-    "start": "2026-12-06T21:05:00+00:00",
-    "home": "Arizona Cardinals",
-    "away": "Philadelphia Eagles",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "State Farm Stadium",
-    "uid": "EAGLES-ESPN-401873104@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873114",
-    "start": "2026-12-13T18:00:00+00:00",
-    "home": "Philadelphia Eagles",
-    "away": "Indianapolis Colts",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "Lincoln Financial Field",
-    "uid": "EAGLES-ESPN-401873114@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873125",
-    "start": "2026-12-19T22:00:00+00:00",
-    "home": "Philadelphia Eagles",
-    "away": "Seattle Seahawks",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "Lincoln Financial Field",
-    "uid": "EAGLES-ESPN-401873125@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873140",
-    "start": "2026-12-25T01:15:00+00:00",
-    "home": "Philadelphia Eagles",
-    "away": "Houston Texans",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "Lincoln Financial Field",
-    "uid": "EAGLES-ESPN-401873140@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873170",
-    "start": "2027-01-04T01:20:00+00:00",
-    "home": "San Francisco 49ers",
-    "away": "Philadelphia Eagles",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "Levi's Stadium",
-    "uid": "EAGLES-ESPN-401873170@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "EAGLES",
-    "id": "401873182",
-    "start": "2027-01-10T05:00:00+00:00",
-    "home": "New York Giants",
-    "away": "Philadelphia Eagles",
-    "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
-    "venue": "MetLife Stadium",
-    "uid": "EAGLES-ESPN-401873182@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "SIXERS",
-    "id": "401909945",
-    "start": "2026-11-08T20:30:00+00:00",
-    "home": "Chicago Bulls",
-    "away": "Philadelphia 76ers",
-    "competition": "nba",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909945/76ers-bulls",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 121,
-      "away": 127
-    },
-    "venue": "United Center",
-    "uid": "SIXERS-ESPN-401909945@favorite-sports"
-  },
-  {
-    "source": "ESPN",
     "team": "SIXERS",
     "id": "401909961",
     "start": "2026-11-11T01:00:00+00:00",
@@ -4293,7 +4124,8 @@
       "home": 1,
       "away": 0
     },
-    "venue": "Subaru Park"
+    "venue": "Subaru Park",
+    "uid": "UNION-ESPN-401933723@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -5080,6 +4912,124 @@
     "status": "scheduled",
     "scores": null,
     "uid": "LFC-Seed-265adea4d33712ea@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873076",
+    "start": "2026-11-22T18:00:00+00:00",
+    "home": "Philadelphia Eagles",
+    "away": "Pittsburgh Steelers",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles",
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 19,
+      "away": 16
+    },
+    "venue": "Lincoln Financial Field",
+    "uid": "EAGLES-ESPN-401873076@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873080",
+    "start": "2026-11-26T21:30:00+00:00",
+    "home": "Dallas Cowboys",
+    "away": "Philadelphia Eagles",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys",
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 38,
+      "away": 39
+    },
+    "venue": "AT&T Stadium",
+    "uid": "EAGLES-ESPN-401873080@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873104",
+    "start": "2026-12-06T21:05:00+00:00",
+    "home": "Arizona Cardinals",
+    "away": "Philadelphia Eagles",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "State Farm Stadium",
+    "uid": "EAGLES-ESPN-401873104@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873114",
+    "start": "2026-12-13T18:00:00+00:00",
+    "home": "Philadelphia Eagles",
+    "away": "Indianapolis Colts",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "Lincoln Financial Field",
+    "uid": "EAGLES-ESPN-401873114@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873125",
+    "start": "2026-12-19T22:00:00+00:00",
+    "home": "Philadelphia Eagles",
+    "away": "Seattle Seahawks",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "Lincoln Financial Field",
+    "uid": "EAGLES-ESPN-401873125@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873140",
+    "start": "2026-12-25T01:15:00+00:00",
+    "home": "Philadelphia Eagles",
+    "away": "Houston Texans",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "Lincoln Financial Field",
+    "uid": "EAGLES-ESPN-401873140@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873170",
+    "start": "2027-01-04T01:20:00+00:00",
+    "home": "San Francisco 49ers",
+    "away": "Philadelphia Eagles",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "Levi's Stadium",
+    "uid": "EAGLES-ESPN-401873170@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "EAGLES",
+    "id": "401873182",
+    "start": "2027-01-10T05:00:00+00:00",
+    "home": "New York Giants",
+    "away": "Philadelphia Eagles",
+    "competition": "nfl",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants",
+    "status": "STATUS_SCHEDULED",
+    "scores": null,
+    "venue": "MetLife Stadium",
+    "uid": "EAGLES-ESPN-401873182@favorite-sports"
   },
   {
     "source": "ESPN",
