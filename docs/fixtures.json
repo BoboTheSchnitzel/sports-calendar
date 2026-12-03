@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020295",
-    "start": "2026-11-12T02:00:00+00:00",
-    "home": "Edmonton Oilers",
-    "away": "Philadelphia Flyers",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020295",
-    "status": "scheduled",
-    "scores": {
-      "home": 3,
-      "away": 2
-    },
-    "venue": "Rogers Place",
-    "uid": "FLYERS-NHL-2026020295@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020319",
     "start": "2026-11-15T00:00:00+00:00",
     "home": "Columbus Blue Jackets",
@@ -2977,20 +2960,50 @@
   },
   {
     "source": "ESPN",
-    "team": "SIXERS",
-    "id": "401909961",
-    "start": "2026-11-11T01:00:00+00:00",
-    "home": "Philadelphia 76ers",
-    "away": "Boston Celtics",
-    "competition": "nba",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909961/celtics-76ers",
-    "status": "STATUS_FINAL",
+    "team": "FRA-M",
+    "id": "401861151",
+    "start": "2026-11-12T19:45:00+00:00",
+    "home": "Italy",
+    "away": "France",
+    "competition": "uefa.nations",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401861151/france-italy",
+    "status": "STATUS_FULL_TIME",
     "scores": {
-      "home": 101,
-      "away": 123
+      "home": 3,
+      "away": 1
     },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "SIXERS-ESPN-401909961@favorite-sports"
+    "venue": "San Siro",
+    "uid": "FRA-M-Seed-9c66d385d9489b84@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "FRA-M",
+    "id": "401861177",
+    "start": "2026-11-15T19:45:00+00:00",
+    "home": "France",
+    "away": "Türkiye",
+    "competition": "uefa.nations",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401861177/turkiye-france",
+    "status": "STATUS_FULL_TIME",
+    "scores": {
+      "home": 2,
+      "away": 1
+    },
+    "venue": "Stade Atlantique",
+    "uid": "FRA-M-ESPN-401861177@favorite-sports"
+  },
+  {
+    "source": "Seed",
+    "team": "FRA-M",
+    "id": "436f793b8f85552e",
+    "start": "2026-11-15T19:45:00+00:00",
+    "home": "France",
+    "away": "Turkey",
+    "competition": "Season fixture (initial checked snapshot)",
+    "url": "",
+    "status": "scheduled",
+    "scores": null,
+    "uid": "FRA-M-Seed-436f793b8f85552e@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -3154,8 +3167,11 @@
     "away": "Memphis Grizzlies",
     "competition": "nba",
     "url": "https://www.espn.com/nba/game/_/gameId/401910069/grizzlies-76ers",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 103,
+      "away": 97
+    },
     "venue": "Xfinity Mobile Arena",
     "uid": "SIXERS-ESPN-401910069@favorite-sports"
   },
@@ -3168,8 +3184,11 @@
     "away": "Denver Nuggets",
     "competition": "nba",
     "url": "https://www.espn.com/nba/game/_/gameId/401910077/nuggets-76ers",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 119,
+      "away": 103
+    },
     "venue": "Xfinity Mobile Arena",
     "uid": "SIXERS-ESPN-401910077@favorite-sports"
   },
@@ -3987,53 +4006,6 @@
   },
   {
     "source": "ESPN",
-    "team": "FRA-M",
-    "id": "401861151",
-    "start": "2026-11-12T19:45:00+00:00",
-    "home": "Italy",
-    "away": "France",
-    "competition": "uefa.nations",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401861151/france-italy",
-    "status": "STATUS_FULL_TIME",
-    "scores": {
-      "home": 3,
-      "away": 1
-    },
-    "venue": "San Siro",
-    "uid": "FRA-M-Seed-9c66d385d9489b84@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "FRA-M",
-    "id": "401861177",
-    "start": "2026-11-15T19:45:00+00:00",
-    "home": "France",
-    "away": "Türkiye",
-    "competition": "uefa.nations",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401861177/turkiye-france",
-    "status": "STATUS_FULL_TIME",
-    "scores": {
-      "home": 2,
-      "away": 1
-    },
-    "venue": "Stade Atlantique",
-    "uid": "FRA-M-ESPN-401861177@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "FRA-M",
-    "id": "436f793b8f85552e",
-    "start": "2026-11-15T19:45:00+00:00",
-    "home": "France",
-    "away": "Turkey",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "uid": "FRA-M-Seed-436f793b8f85552e@favorite-sports"
-  },
-  {
-    "source": "ESPN",
     "team": "USA-M",
     "id": "401929710",
     "start": "2026-11-14T21:30:00+00:00",
@@ -4112,6 +4084,22 @@
     },
     "venue": "Subaru Park",
     "uid": "UNION-ESPN-401933723@favorite-sports"
+  },
+  {
+    "source": "ESPN",
+    "team": "UNION",
+    "id": "401933719",
+    "start": "2026-12-03T00:00:00+00:00",
+    "home": "New England Revolution",
+    "away": "Philadelphia Union",
+    "competition": "usa.1",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401933719/philadelphia-union-new-england-revolution",
+    "status": "STATUS_FULL_TIME",
+    "scores": {
+      "home": 2,
+      "away": 1
+    },
+    "venue": "Gillette Stadium"
   },
   {
     "source": "ESPN",
@@ -4523,16 +4511,20 @@
     "uid": "LFC-Seed-a5d77033c994e956@favorite-sports"
   },
   {
-    "source": "Seed",
+    "source": "ESPN",
     "team": "LFC",
-    "id": "5b59df9173579b69",
+    "id": "401879219",
     "start": "2026-12-02T19:30:00+00:00",
-    "home": "Liverpool FC",
+    "home": "Liverpool",
     "away": "Sunderland",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
+    "competition": "eng.1",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
+    "status": "STATUS_FULL_TIME",
+    "scores": {
+      "home": 2,
+      "away": 1
+    },
+    "venue": "Anfield",
     "uid": "LFC-Seed-5b59df9173579b69@favorite-sports"
   },
   {
