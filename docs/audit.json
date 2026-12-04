@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-03T05:18:10.013492+00:00",
+  "generated": "2026-12-04T06:07:27.156524+00:00",
   "count": {
     "PFC-M": 26,
     "PFC-W": 15,
     "LFC": 32,
     "UNION": 3,
-    "FRA-M": 3,
+    "FRA-M": 2,
     "FRA-W": 2,
     "USA-M": 3,
     "USA-W": 1,
     "EAGLES": 8,
-    "SIXERS": 69,
+    "SIXERS": 68,
     "FLYERS": 73,
     "PHILLIES": 136
   },
-  "total": 371,
+  "total": 369,
   "paris_venue_known": 17,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
@@ -116,7 +116,7 @@
         "source": "MLB",
         "team": "PHILLIES",
         "id": "852652",
-        "start": "2027-04-30T10:33:00+00:00",
+        "start": "2027-05-01T02:15:00+00:00",
         "home": "San Francisco Giants",
         "away": "Philadelphia Phillies",
         "competition": "MLB",
@@ -125,36 +125,6 @@
         "scores": null,
         "venue": "Oracle Park",
         "uid": "PHILLIES-MLB-852652@favorite-sports"
-      },
-      "espn": {
-        "source": "ESPN",
-        "team": "PHILLIES",
-        "id": "401894244",
-        "start": "2027-04-30T04:00:00+00:00",
-        "home": "San Francisco Giants",
-        "away": "Philadelphia Phillies",
-        "competition": "mlb",
-        "url": "https://www.espn.com/mlb/game/_/gameId/401894244/phillies-giants",
-        "status": "STATUS_SCHEDULED",
-        "scores": null,
-        "venue": "Oracle Park"
-      },
-      "issue": "Kickoff difference >15 min; official schedule used"
-    },
-    {
-      "team": "PHILLIES",
-      "official": {
-        "source": "MLB",
-        "team": "PHILLIES",
-        "id": "852656",
-        "start": "2027-05-01T10:33:00+00:00",
-        "home": "San Francisco Giants",
-        "away": "Philadelphia Phillies",
-        "competition": "MLB",
-        "url": "https://www.mlb.com/gameday/852656",
-        "status": "scheduled",
-        "scores": null,
-        "venue": "Oracle Park"
       },
       "espn": {
         "source": "ESPN",
@@ -176,8 +146,38 @@
       "official": {
         "source": "MLB",
         "team": "PHILLIES",
+        "id": "852656",
+        "start": "2027-05-01T23:15:00+00:00",
+        "home": "San Francisco Giants",
+        "away": "Philadelphia Phillies",
+        "competition": "MLB",
+        "url": "https://www.mlb.com/gameday/852656",
+        "status": "scheduled",
+        "scores": null,
+        "venue": "Oracle Park"
+      },
+      "espn": {
+        "source": "ESPN",
+        "team": "PHILLIES",
+        "id": "401894274",
+        "start": "2027-05-02T04:00:00+00:00",
+        "home": "San Francisco Giants",
+        "away": "Philadelphia Phillies",
+        "competition": "mlb",
+        "url": "https://www.espn.com/mlb/game/_/gameId/401894274/phillies-giants",
+        "status": "STATUS_SCHEDULED",
+        "scores": null,
+        "venue": "Oracle Park"
+      },
+      "issue": "Kickoff difference >15 min; official schedule used"
+    },
+    {
+      "team": "PHILLIES",
+      "official": {
+        "source": "MLB",
+        "team": "PHILLIES",
         "id": "852658",
-        "start": "2027-05-02T10:33:00+00:00",
+        "start": "2027-05-02T20:05:00+00:00",
         "home": "San Francisco Giants",
         "away": "Philadelphia Phillies",
         "competition": "MLB",

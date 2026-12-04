@@ -162,7 +162,10 @@
     "competition": "NHL",
     "url": "https://www.nhl.com/gamecenter/2026020452",
     "status": "scheduled",
-    "scores": null,
+    "scores": {
+      "home": 2,
+      "away": 3
+    },
     "venue": "Xfinity Mobile Arena",
     "uid": "FLYERS-NHL-2026020452@favorite-sports"
   },
@@ -951,8 +954,11 @@
     "away": "New York Islanders",
     "competition": "nhl",
     "url": "https://www.espn.com/nhl/game/_/gameId/401892847/islanders-flyers",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 2,
+      "away": 3
+    },
     "venue": "Xfinity Mobile Arena",
     "uid": "FLYERS-ESPN-401892847@favorite-sports"
   },
@@ -1772,7 +1778,7 @@
     "source": "MLB",
     "team": "PHILLIES",
     "id": "852652",
-    "start": "2027-04-30T10:33:00+00:00",
+    "start": "2027-05-01T02:15:00+00:00",
     "home": "San Francisco Giants",
     "away": "Philadelphia Phillies",
     "competition": "MLB",
@@ -1786,7 +1792,7 @@
     "source": "MLB",
     "team": "PHILLIES",
     "id": "852658",
-    "start": "2027-05-02T10:33:00+00:00",
+    "start": "2027-05-02T20:05:00+00:00",
     "home": "San Francisco Giants",
     "away": "Philadelphia Phillies",
     "competition": "MLB",
@@ -2960,67 +2966,50 @@
   },
   {
     "source": "ESPN",
-    "team": "FRA-M",
-    "id": "401861151",
-    "start": "2026-11-12T19:45:00+00:00",
-    "home": "Italy",
-    "away": "France",
-    "competition": "uefa.nations",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401861151/france-italy",
+    "team": "USA-M",
+    "id": "401929710",
+    "start": "2026-11-14T21:30:00+00:00",
+    "home": "Haiti",
+    "away": "United States",
+    "competition": "concacaf.nations.league",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401929710/united-states-haiti",
     "status": "STATUS_FULL_TIME",
     "scores": {
-      "home": 3,
-      "away": 1
+      "home": 0,
+      "away": 6
     },
-    "venue": "San Siro",
-    "uid": "FRA-M-Seed-9c66d385d9489b84@favorite-sports"
+    "venue": "Nu Stadium",
+    "uid": "USA-M-Seed-f070fa6900f4c1b6@favorite-sports"
   },
   {
     "source": "ESPN",
-    "team": "FRA-M",
-    "id": "401861177",
-    "start": "2026-11-15T19:45:00+00:00",
-    "home": "France",
-    "away": "Türkiye",
-    "competition": "uefa.nations",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401861177/turkiye-france",
+    "team": "USA-M",
+    "id": "401929766",
+    "start": "2026-11-18T00:00:00+00:00",
+    "home": "United States",
+    "away": "Haiti",
+    "competition": "concacaf.nations.league",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-states",
     "status": "STATUS_FULL_TIME",
     "scores": {
       "home": 2,
-      "away": 1
+      "away": 0
     },
-    "venue": "Stade Atlantique",
-    "uid": "FRA-M-ESPN-401861177@favorite-sports"
+    "venue": "TQL Stadium",
+    "uid": "USA-M-Seed-f0348546292c7a27@favorite-sports"
   },
   {
     "source": "Seed",
-    "team": "FRA-M",
-    "id": "436f793b8f85552e",
-    "start": "2026-11-15T19:45:00+00:00",
-    "home": "France",
-    "away": "Turkey",
+    "team": "USA-M",
+    "id": "effa6d7866bf0a11",
+    "start": "2026-12-13T20:30:00+00:00",
+    "home": "United States",
+    "away": "Jamaica",
     "competition": "Season fixture (initial checked snapshot)",
     "url": "",
     "status": "scheduled",
     "scores": null,
-    "uid": "FRA-M-Seed-436f793b8f85552e@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "SIXERS",
-    "id": "401909976",
-    "start": "2026-11-13T00:00:00+00:00",
-    "home": "Philadelphia 76ers",
-    "away": "Toronto Raptors",
-    "competition": "nba",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909976/raptors-76ers",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 123,
-      "away": 112
-    },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "SIXERS-ESPN-401909976@favorite-sports"
+    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -4006,50 +3995,33 @@
   },
   {
     "source": "ESPN",
-    "team": "USA-M",
-    "id": "401929710",
-    "start": "2026-11-14T21:30:00+00:00",
-    "home": "Haiti",
-    "away": "United States",
-    "competition": "concacaf.nations.league",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401929710/united-states-haiti",
-    "status": "STATUS_FULL_TIME",
-    "scores": {
-      "home": 0,
-      "away": 6
-    },
-    "venue": "Nu Stadium",
-    "uid": "USA-M-Seed-f070fa6900f4c1b6@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "USA-M",
-    "id": "401929766",
-    "start": "2026-11-18T00:00:00+00:00",
-    "home": "United States",
-    "away": "Haiti",
-    "competition": "concacaf.nations.league",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-states",
+    "team": "FRA-M",
+    "id": "401861177",
+    "start": "2026-11-15T19:45:00+00:00",
+    "home": "France",
+    "away": "Türkiye",
+    "competition": "uefa.nations",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401861177/turkiye-france",
     "status": "STATUS_FULL_TIME",
     "scores": {
       "home": 2,
-      "away": 0
+      "away": 1
     },
-    "venue": "TQL Stadium",
-    "uid": "USA-M-Seed-f0348546292c7a27@favorite-sports"
+    "venue": "Stade Atlantique",
+    "uid": "FRA-M-ESPN-401861177@favorite-sports"
   },
   {
     "source": "Seed",
-    "team": "USA-M",
-    "id": "effa6d7866bf0a11",
-    "start": "2026-12-13T20:30:00+00:00",
-    "home": "United States",
-    "away": "Jamaica",
+    "team": "FRA-M",
+    "id": "436f793b8f85552e",
+    "start": "2026-11-15T19:45:00+00:00",
+    "home": "France",
+    "away": "Turkey",
     "competition": "Season fixture (initial checked snapshot)",
     "url": "",
     "status": "scheduled",
     "scores": null,
-    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
+    "uid": "FRA-M-Seed-436f793b8f85552e@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -4099,7 +4071,8 @@
       "home": 2,
       "away": 1
     },
-    "venue": "Gillette Stadium"
+    "venue": "Gillette Stadium",
+    "uid": "UNION-ESPN-401933719@favorite-sports"
   },
   {
     "source": "ESPN",
