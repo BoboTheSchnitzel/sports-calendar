@@ -3190,8 +3190,11 @@
     "away": "Philadelphia 76ers",
     "competition": "nba",
     "url": "https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 107,
+      "away": 98
+    },
     "venue": "State Farm Arena",
     "uid": "SIXERS-ESPN-401909450@favorite-sports"
   },
@@ -5011,19 +5014,6 @@
     "status": "scheduled",
     "scores": null,
     "uid": "FRA-W-Seed-c21f5ea1cc683c60@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "PFC-W",
-    "id": "cb79a8cdc3a705c3",
-    "start": "2026-11-14T14:00:00+00:00",
-    "home": "Le Havre",
-    "away": "Paris FC Women",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "uid": "PFC-W-Seed-cb79a8cdc3a705c3@favorite-sports"
   },
   {
     "source": "Seed",
