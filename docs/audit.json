@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:17:10.208805+00:00",
+  "generated": "2026-12-08T16:54:33.903595+00:00",
   "count": {
     "PFC-M": 27,
     "PFC-W": 14,
@@ -10,11 +10,11 @@
     "USA-M": 2,
     "USA-W": 1,
     "EAGLES": 8,
-    "SIXERS": 68,
+    "SIXERS": 67,
     "FLYERS": 71,
     "PHILLIES": 136
   },
-  "total": 364,
+  "total": 363,
   "paris_venue_known": 18,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
@@ -515,7 +515,6 @@
     "ESPN roster lookup unresolved: PFC-W in fra.fem. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1.f/teams?limit=1000: HTTP Error 404: Not Found",
     "ESPN roster lookup unresolved: PFC-W in fra.1.f. No match was guessed.",
-    "ESPN roster lookup unresolved: LFC in eng.fa. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.w/teams?limit=1000: HTTP Error 404: Not Found",
     "ESPN roster lookup unresolved: FRA-W in fifa.world.w. No match was guessed.",
     "ESPN roster lookup unresolved: USA-W in fifa.world.w. No match was guessed.",

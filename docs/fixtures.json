@@ -1271,7 +1271,7 @@
     "source": "MLB",
     "team": "PHILLIES",
     "id": "868443",
-    "start": "2027-03-09T08:33:00+00:00",
+    "start": "2027-03-09T18:05:00+00:00",
     "home": "Tampa Bay Rays",
     "away": "Philadelphia Phillies",
     "competition": "MLB",
@@ -2935,20 +2935,33 @@
   },
   {
     "source": "ESPN",
-    "team": "SIXERS",
-    "id": "401909997",
-    "start": "2026-11-17T00:30:00+00:00",
-    "home": "Brooklyn Nets",
-    "away": "Philadelphia 76ers",
-    "competition": "nba",
-    "url": "https://www.espn.com/nba/game/_/gameId/401909997/76ers-nets",
-    "status": "STATUS_FINAL",
+    "team": "USA-M",
+    "id": "401929766",
+    "start": "2026-11-18T00:00:00+00:00",
+    "home": "United States",
+    "away": "Haiti",
+    "competition": "concacaf.nations.league",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-states",
+    "status": "STATUS_FULL_TIME",
     "scores": {
-      "home": 123,
-      "away": 135
+      "home": 2,
+      "away": 0
     },
-    "venue": "Barclays Center",
-    "uid": "SIXERS-ESPN-401909997@favorite-sports"
+    "venue": "TQL Stadium",
+    "uid": "USA-M-Seed-f0348546292c7a27@favorite-sports"
+  },
+  {
+    "source": "Seed",
+    "team": "USA-M",
+    "id": "effa6d7866bf0a11",
+    "start": "2026-12-13T20:30:00+00:00",
+    "home": "United States",
+    "away": "Jamaica",
+    "competition": "Season fixture (initial checked snapshot)",
+    "url": "",
+    "status": "scheduled",
+    "scores": null,
+    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -3914,36 +3927,6 @@
     "scores": null,
     "venue": "Xfinity Mobile Arena",
     "uid": "SIXERS-ESPN-401910942@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "USA-M",
-    "id": "401929766",
-    "start": "2026-11-18T00:00:00+00:00",
-    "home": "United States",
-    "away": "Haiti",
-    "competition": "concacaf.nations.league",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-states",
-    "status": "STATUS_FULL_TIME",
-    "scores": {
-      "home": 2,
-      "away": 0
-    },
-    "venue": "TQL Stadium",
-    "uid": "USA-M-Seed-f0348546292c7a27@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "USA-M",
-    "id": "effa6d7866bf0a11",
-    "start": "2026-12-13T20:30:00+00:00",
-    "home": "United States",
-    "away": "Jamaica",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
   },
   {
     "source": "ESPN",
