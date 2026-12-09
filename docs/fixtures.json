@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020337",
-    "start": "2026-11-18T00:00:00+00:00",
-    "home": "Philadelphia Flyers",
-    "away": "Buffalo Sabres",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020337",
-    "status": "scheduled",
-    "scores": {
-      "home": 4,
-      "away": 3
-    },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "FLYERS-NHL-2026020337@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020348",
     "start": "2026-11-20T00:00:00+00:00",
     "home": "Ottawa Senators",
@@ -162,7 +145,10 @@
     "competition": "NHL",
     "url": "https://www.nhl.com/gamecenter/2026020492",
     "status": "scheduled",
-    "scores": null,
+    "scores": {
+      "home": 4,
+      "away": 3
+    },
     "venue": "Canada Life Centre",
     "uid": "FLYERS-NHL-2026020492@favorite-sports"
   },
@@ -2935,36 +2921,6 @@
   },
   {
     "source": "ESPN",
-    "team": "USA-M",
-    "id": "401929766",
-    "start": "2026-11-18T00:00:00+00:00",
-    "home": "United States",
-    "away": "Haiti",
-    "competition": "concacaf.nations.league",
-    "url": "https://www.espn.com/soccer/match/_/gameId/401929766/haiti-united-states",
-    "status": "STATUS_FULL_TIME",
-    "scores": {
-      "home": 2,
-      "away": 0
-    },
-    "venue": "TQL Stadium",
-    "uid": "USA-M-Seed-f0348546292c7a27@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "USA-M",
-    "id": "effa6d7866bf0a11",
-    "start": "2026-12-13T20:30:00+00:00",
-    "home": "United States",
-    "away": "Jamaica",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
-  },
-  {
-    "source": "ESPN",
     "team": "SIXERS",
     "id": "401910010",
     "start": "2026-11-19T00:00:00+00:00",
@@ -5146,5 +5102,18 @@
     "status": "scheduled",
     "scores": null,
     "uid": "USA-W-Seed-708a994b3acbac4b@favorite-sports"
+  },
+  {
+    "source": "Seed",
+    "team": "USA-M",
+    "id": "effa6d7866bf0a11",
+    "start": "2026-12-13T20:30:00+00:00",
+    "home": "United States",
+    "away": "Jamaica",
+    "competition": "Season fixture (initial checked snapshot)",
+    "url": "",
+    "status": "scheduled",
+    "scores": null,
+    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
   }
 ]
