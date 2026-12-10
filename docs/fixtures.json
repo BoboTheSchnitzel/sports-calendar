@@ -2922,23 +2922,6 @@
   {
     "source": "ESPN",
     "team": "SIXERS",
-    "id": "401910010",
-    "start": "2026-11-19T00:00:00+00:00",
-    "home": "Orlando Magic",
-    "away": "Philadelphia 76ers",
-    "competition": "nba",
-    "url": "https://www.espn.com/nba/game/_/gameId/401910010/76ers-magic",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 116,
-      "away": 121
-    },
-    "venue": "Kia Center",
-    "uid": "SIXERS-ESPN-401910010@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "SIXERS",
     "id": "401910023",
     "start": "2026-11-21T18:00:00+00:00",
     "home": "Philadelphia 76ers",
@@ -4396,16 +4379,20 @@
     "uid": "LFC-Seed-029d499f2f96d070@favorite-sports"
   },
   {
-    "source": "Seed",
+    "source": "ESPN",
     "team": "LFC",
-    "id": "e7e36bdfad28528c",
+    "id": "401915369",
     "start": "2026-12-09T20:00:00+00:00",
-    "home": "Liverpool FC",
+    "home": "Liverpool",
     "away": "FC Porto",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
+    "competition": "uefa.champions",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401915369/fc-porto-liverpool",
+    "status": "STATUS_FULL_TIME",
+    "scores": {
+      "home": 1,
+      "away": 2
+    },
+    "venue": "Anfield",
     "uid": "LFC-Seed-e7e36bdfad28528c@favorite-sports"
   },
   {
@@ -4900,20 +4887,6 @@
     },
     "venue": "Stade Bonal",
     "uid": "FRA-W-Seed-c21f5ea1cc683c60@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "PFC-W",
-    "id": "e80e257207b0b78e",
-    "start": "2026-11-19T17:45:00+00:00",
-    "home": "Paris FC Women",
-    "away": "HB Køge",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "venue": null,
-    "uid": "PFC-W-Seed-e80e257207b0b78e@favorite-sports"
   },
   {
     "source": "Seed",
