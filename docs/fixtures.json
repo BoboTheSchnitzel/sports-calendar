@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020348",
-    "start": "2026-11-20T00:00:00+00:00",
-    "home": "Ottawa Senators",
-    "away": "Philadelphia Flyers",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020348",
-    "status": "scheduled",
-    "scores": {
-      "home": 5,
-      "away": 6
-    },
-    "venue": "Canadian Tire Centre",
-    "uid": "FLYERS-NHL-2026020348@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020365",
     "start": "2026-11-22T00:00:00+00:00",
     "home": "Montréal Canadiens",
@@ -3064,8 +3047,11 @@
     "away": "Detroit Pistons",
     "competition": "nba",
     "url": "https://www.espn.com/nba/game/_/gameId/401938680/pistons-76ers",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 93,
+      "away": 110
+    },
     "venue": "Xfinity Mobile Arena",
     "uid": "SIXERS-ESPN-401938680@favorite-sports"
   },
