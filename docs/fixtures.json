@@ -4277,9 +4277,12 @@
     "home": "Philadelphia Eagles",
     "away": "Indianapolis Colts",
     "competition": "nfl",
-    "url": "https://www.espn.com/nfl/game?gameId=401873114",
-    "status": "STATUS_IN_PROGRESS",
-    "scores": null,
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 0,
+      "away": 27
+    },
     "venue": "Lincoln Financial Field",
     "uid": "EAGLES-ESPN-401873114@favorite-sports"
   },
@@ -4756,6 +4759,23 @@
     "uid": "UNION-ESPN-401933719@favorite-sports"
   },
   {
+    "source": "ESPN",
+    "team": "USA-M",
+    "id": "401930977",
+    "start": "2026-12-13T20:30:00+00:00",
+    "home": "United States",
+    "away": "Jamaica",
+    "competition": "fifa.friendly",
+    "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states",
+    "status": "STATUS_FULL_TIME",
+    "scores": {
+      "home": 4,
+      "away": 0
+    },
+    "venue": "Inter Miami CF Stadium",
+    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
+  },
+  {
     "source": "Seed",
     "team": "USA-W",
     "id": "708a994b3acbac4b",
@@ -4928,18 +4948,5 @@
     "scores": null,
     "venue": null,
     "uid": "PFC-W-Seed-ed363af22ed1a050@favorite-sports"
-  },
-  {
-    "source": "Seed",
-    "team": "USA-M",
-    "id": "effa6d7866bf0a11",
-    "start": "2026-12-13T20:30:00+00:00",
-    "home": "United States",
-    "away": "Jamaica",
-    "competition": "Season fixture (initial checked snapshot)",
-    "url": "",
-    "status": "scheduled",
-    "scores": null,
-    "uid": "USA-M-Seed-effa6d7866bf0a11@favorite-sports"
   }
 ]
