@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:47:13.957499+00:00",
+  "generated": "2026-12-18T11:28:08.538287+00:00",
   "count": {
     "PFC-M": 25,
     "PFC-W": 12,
@@ -9,12 +9,12 @@
     "FRA-W": 2,
     "USA-M": 1,
     "USA-W": 1,
-    "EAGLES": 7,
+    "EAGLES": 6,
     "SIXERS": 63,
     "FLYERS": 66,
     "PHILLIES": 136
   },
-  "total": 346,
+  "total": 345,
   "paris_venue_known": 17,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
