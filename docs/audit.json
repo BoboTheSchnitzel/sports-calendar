@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20T10:56:26.303993+00:00",
+  "generated": "2026-12-21T13:17:08.363274+00:00",
   "count": {
     "PFC-M": 23,
     "PFC-W": 12,
-    "LFC": 31,
+    "LFC": 30,
     "UNION": 1,
     "FRA-M": 0,
     "FRA-W": 1,
@@ -14,7 +14,7 @@
     "FLYERS": 63,
     "PHILLIES": 136
   },
-  "total": 335,
+  "total": 334,
   "paris_venue_known": 16,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
@@ -107,6 +107,37 @@
         "status": "STATUS_SCHEDULED",
         "scores": null,
         "venue": "Wrigley Field"
+      },
+      "issue": "Kickoff difference >15 min; official schedule used"
+    },
+    {
+      "team": "PHILLIES",
+      "official": {
+        "source": "MLB",
+        "team": "PHILLIES",
+        "id": "852891",
+        "start": "2027-04-22T23:10:00+00:00",
+        "home": "Philadelphia Phillies",
+        "away": "Los Angeles Dodgers",
+        "competition": "MLB",
+        "url": "https://www.mlb.com/gameday/852891",
+        "status": "scheduled",
+        "scores": null,
+        "venue": "Citizens Bank Park",
+        "uid": "PHILLIES-MLB-852891@favorite-sports"
+      },
+      "espn": {
+        "source": "ESPN",
+        "team": "PHILLIES",
+        "id": "401894135",
+        "start": "2027-04-22T22:05:00+00:00",
+        "home": "Philadelphia Phillies",
+        "away": "Los Angeles Dodgers",
+        "competition": "mlb",
+        "url": "https://www.espn.com/mlb/game/_/gameId/401894135/dodgers-phillies",
+        "status": "STATUS_SCHEDULED",
+        "scores": null,
+        "venue": "Citizens Bank Park"
       },
       "issue": "Kickoff difference >15 min; official schedule used"
     },
