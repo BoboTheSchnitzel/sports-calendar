@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020452",
-    "start": "2026-12-04T00:30:00+00:00",
-    "home": "Philadelphia Flyers",
-    "away": "New York",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020452",
-    "status": "scheduled",
-    "scores": {
-      "home": 2,
-      "away": 3
-    },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "FLYERS-NHL-2026020452@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020473",
     "start": "2026-12-06T01:00:00+00:00",
     "home": "Minnesota Wild",
@@ -781,23 +764,6 @@
     "scores": null,
     "venue": "Xfinity Mobile Arena",
     "uid": "FLYERS-NHL-2026021329@favorite-sports"
-  },
-  {
-    "source": "ESPN",
-    "team": "FLYERS",
-    "id": "401892847",
-    "start": "2026-12-04T00:30:00+00:00",
-    "home": "Philadelphia Flyers",
-    "away": "New York Islanders",
-    "competition": "nhl",
-    "url": "https://www.espn.com/nhl/game/_/gameId/401892847/islanders-flyers",
-    "status": "STATUS_FINAL",
-    "scores": {
-      "home": 2,
-      "away": 3
-    },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "FLYERS-ESPN-401892847@favorite-sports"
   },
   {
     "source": "ESPN",
@@ -4443,8 +4409,11 @@
     "away": "Houston Texans",
     "competition": "nfl",
     "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 13,
+      "away": 17
+    },
     "venue": "Lincoln Financial Field",
     "uid": "EAGLES-ESPN-401873140@favorite-sports"
   },
