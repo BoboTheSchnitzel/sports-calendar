@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-26T11:47:47.259315+00:00",
+  "generated": "2026-12-27T11:54:55.180697+00:00",
   "count": {
-    "PFC-M": 23,
+    "PFC-M": 21,
     "PFC-W": 12,
-    "LFC": 29,
+    "LFC": 28,
     "UNION": 0,
     "FRA-M": 0,
-    "FRA-W": 1,
+    "FRA-W": 0,
     "USA-M": 1,
     "USA-W": 0,
     "EAGLES": 6,
     "SIXERS": 58,
-    "FLYERS": 60,
-    "PHILLIES": 136
+    "FLYERS": 59,
+    "PHILLIES": 135
   },
-  "total": 326,
-  "paris_venue_known": 16,
+  "total": 320,
+  "paris_venue_known": 14,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
     {
@@ -576,7 +576,7 @@
         "source": "MLB",
         "team": "PHILLIES",
         "id": "852840",
-        "start": "2027-09-06T07:33:00+00:00",
+        "start": "2027-09-06T17:05:00+00:00",
         "home": "Philadelphia Phillies",
         "away": "Miami Marlins",
         "competition": "MLB",
