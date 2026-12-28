@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:54:55.180697+00:00",
+  "generated": "2026-12-28T14:35:27.380216+00:00",
   "count": {
     "PFC-M": 21,
     "PFC-W": 12,
@@ -9,12 +9,12 @@
     "FRA-W": 0,
     "USA-M": 1,
     "USA-W": 0,
-    "EAGLES": 6,
+    "EAGLES": 5,
     "SIXERS": 58,
     "FLYERS": 59,
     "PHILLIES": 135
   },
-  "total": 320,
+  "total": 319,
   "paris_venue_known": 14,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
@@ -230,6 +230,37 @@
         "status": "STATUS_SCHEDULED",
         "scores": null,
         "venue": "Oracle Park"
+      },
+      "issue": "Kickoff difference >15 min; official schedule used"
+    },
+    {
+      "team": "PHILLIES",
+      "official": {
+        "source": "MLB",
+        "team": "PHILLIES",
+        "id": "852879",
+        "start": "2027-05-19T17:05:00+00:00",
+        "home": "Philadelphia Phillies",
+        "away": "Miami Marlins",
+        "competition": "MLB",
+        "url": "https://www.mlb.com/gameday/852879",
+        "status": "scheduled",
+        "scores": null,
+        "venue": "Citizens Bank Park",
+        "uid": "PHILLIES-MLB-852879@favorite-sports"
+      },
+      "espn": {
+        "source": "ESPN",
+        "team": "PHILLIES",
+        "id": "401894498",
+        "start": "2027-05-19T17:35:00+00:00",
+        "home": "Philadelphia Phillies",
+        "away": "Miami Marlins",
+        "competition": "mlb",
+        "url": "https://www.espn.com/mlb/game/_/gameId/401894498/marlins-phillies",
+        "status": "STATUS_SCHEDULED",
+        "scores": null,
+        "venue": "Citizens Bank Park"
       },
       "issue": "Kickoff difference >15 min; official schedule used"
     },
