@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-30T12:57:54.035052+00:00",
+  "generated": "2026-12-31T13:17:03.254937+00:00",
   "count": {
     "PFC-M": 21,
     "PFC-W": 12,
-    "LFC": 28,
+    "LFC": 27,
     "UNION": 0,
     "FRA-M": 0,
     "FRA-W": 0,
@@ -14,7 +14,7 @@
     "FLYERS": 58,
     "PHILLIES": 135
   },
-  "total": 318,
+  "total": 317,
   "paris_venue_known": 14,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
