@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:17:03.254937+00:00",
+  "generated": "2027-01-01T13:48:34.716497+00:00",
   "count": {
     "PFC-M": 21,
     "PFC-W": 12,
@@ -10,11 +10,11 @@
     "USA-M": 1,
     "USA-W": 0,
     "EAGLES": 5,
-    "SIXERS": 58,
+    "SIXERS": 57,
     "FLYERS": 58,
     "PHILLIES": 135
   },
-  "total": 317,
+  "total": 316,
   "paris_venue_known": 14,
   "matches_with_verified_broadcast": 0,
   "conflicts": [
@@ -638,8 +638,11 @@
     "ESPN roster lookup unresolved: PFC-W in fra.fem. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1.f/teams?limit=1000: HTTP Error 404: Not Found",
     "ESPN roster lookup unresolved: PFC-W in fra.1.f. No match was guessed.",
+    "ESPN roster lookup unresolved: FRA-M in fifa.friendly. No match was guessed.",
+    "ESPN roster lookup unresolved: FRA-W in fifa.friendly.w. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world.w/teams?limit=1000: HTTP Error 404: Not Found",
     "ESPN roster lookup unresolved: FRA-W in fifa.world.w. No match was guessed.",
+    "ESPN roster lookup unresolved: USA-M in fifa.friendly. No match was guessed.",
     "ESPN roster lookup unresolved: USA-W in fifa.world.w. No match was guessed.",
     "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.w.championship/teams?limit=1000: HTTP Error 404: Not Found",
     "ESPN roster lookup unresolved: USA-W in concacaf.w.championship. No match was guessed.",
