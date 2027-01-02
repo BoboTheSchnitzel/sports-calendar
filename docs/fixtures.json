@@ -2,23 +2,6 @@
   {
     "source": "NHL",
     "team": "FLYERS",
-    "id": "2026020511",
-    "start": "2026-12-12T00:00:00+00:00",
-    "home": "Philadelphia Flyers",
-    "away": "Calgary Flames",
-    "competition": "NHL",
-    "url": "https://www.nhl.com/gamecenter/2026020511",
-    "status": "scheduled",
-    "scores": {
-      "home": 4,
-      "away": 0
-    },
-    "venue": "Xfinity Mobile Arena",
-    "uid": "FLYERS-NHL-2026020511@favorite-sports"
-  },
-  {
-    "source": "NHL",
-    "team": "FLYERS",
     "id": "2026020532",
     "start": "2026-12-15T00:00:00+00:00",
     "home": "Philadelphia Flyers",
@@ -145,7 +128,10 @@
     "competition": "NHL",
     "url": "https://www.nhl.com/gamecenter/2026020653",
     "status": "scheduled",
-    "scores": null,
+    "scores": {
+      "home": 1,
+      "away": 2
+    },
     "venue": "SAP Center at San Jose",
     "uid": "FLYERS-NHL-2026020653@favorite-sports"
   },
@@ -3548,8 +3534,11 @@
     "away": "Philadelphia 76ers",
     "competition": "nba",
     "url": "https://www.espn.com/nba/game/_/gameId/401910238/76ers-bucks",
-    "status": "STATUS_SCHEDULED",
-    "scores": null,
+    "status": "STATUS_FINAL",
+    "scores": {
+      "home": 101,
+      "away": 113
+    },
     "venue": "Fiserv Forum",
     "uid": "SIXERS-ESPN-401910238@favorite-sports"
   },
